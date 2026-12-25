@@ -8,6 +8,6 @@
   "scripts": {
     "construir": "node construir.mjs",
     "iniciar": "node construir.mjs && node servidor.js",
-    "test": "node --test"
+    "test": "node construir.mjs && node --test"
   }
 }
