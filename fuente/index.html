@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es" data-modo="demo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{nombre}} en {{ciudad}}: reserva prácticas online</title>
+<meta name="description" content="Reserva prácticas de coche y moto en {{ciudad}} desde el móvil. Elige profesor, día y hora, mira precios y cambia tu cita sin llamar.">
+<link rel="canonical" href="{{dominio}}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{{nombre}}: reserva tus prácticas online">
+<meta property="og:description" content="Elige profesor, día y hora desde el móvil.">
+<meta property="og:url" content="{{dominio}}/">
+<meta property="og:image" content="{{dominio}}/portada.jpg">
+<meta name="theme-color" content="#ffc917">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+<script type="module" src="app.js"></script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
+<script type="application/ld+json">{{{jsonld}}}</script>
+</head>
+<body>
+<a class="saltar" href="#reservar">Ir a la reserva</a>
+<header class="barra">
+  <a class="marca" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5"/><path d="M11 6h5v15h8v5H11z"/></svg>{{nombreCorto}}</a>
+  <nav aria-label="Principal">
+    <a href="#precios">Precios</a>
+    <a href="#profesores">Profesores</a>
+    <a href="#mi-reserva">Mi reserva</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="telefono" href="tel:+34{{telefonoLimpio}}">{{telefono}}</a>
+</header>
+
+<main>
+<section class="portada" id="inicio" aria-labelledby="titulo">
+  <div class="portada-texto ancho">
+    <h1 id="titulo">Elige hora y ponte al volante</h1>
+    <div>
+      <p>Reserva tus prácticas de {{duracion}} minutos sin llamar a la autoescuela.</p>
+      <p class="acciones"><a class="boton" href="#reservar">Reservar práctica</a><a class="enlace" href="#precios">Ver precios</a></p>
+    </div>
+  </div>
+  <svg class="calle" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Vista desde arriba: el coche de la autoescuela aparca marcha atrás entre dos coches">
+    <defs>
+      <g id="turismo">
+        <rect class="sombra" x="-100" y="-40" width="204" height="92" rx="30"/>
+        <path class="retrovisor" d="M22-46l12-12 9 3-3 12zM22 46l12 12 9-3-3-12z"/>
+        <rect class="chapa" x="-102" y="-46" width="204" height="92" rx="28"/>
+        <path class="luna" d="M28-36c22 4 32 18 32 36S50 32 28 36L12 28c4-18 4-38 0-56z"/>
+        <path class="luna" d="M-60-32c-10 10-14 20-14 32s4 22 14 32l14-6c-4-16-4-36 0-52z"/>
+        <path class="luna" d="M-42-39h60l-10 8h-42zM-42 39h60l-10-8h-42z"/>
+        <path class="faro" d="M88-38c8 4 11 10 12 18l-10-3zM88 38c8-4 11-10 12-18l-10 3z"/>
+        <path class="piloto" d="M-92-36c-6 4-8 9-9 15l6-1zM-92 36c-6-4-8-9-9-15l6 1z"/>
+      </g>
+      <g id="arbol"><circle class="copa-sombra" cx="8" cy="12" r="50"/><path class="copa" d="M0-52c16-4 30 6 34 18 14 2 22 18 16 32 6 14-4 30-18 32-6 14-24 20-36 12-14 6-30-2-34-16-14-4-20-20-12-32-6-14 4-30 18-32 6-10 18-16 32-14z"/><path class="copa-luz" d="M-8-36c10-4 22 0 26 10-10-4-18-2-24 4-8-2-12-8-2-14z"/></g>
+    </defs>
+    <rect class="asfalto" width="1600" height="400"/>
+    <rect class="bordillo" y="400" width="1600" height="12"/>
+    <rect class="acera" y="412" width="1600" height="108"/>
+    <path class="linea" d="M0 20h1600"/>
+    <path class="linea discontinua" d="M0 142h1600"/>
+    <path class="linea" d="M252 268v118M532 268v118M812 268v118M1092 268v118M1372 268v118"/>
+    <g class="paso"><path d="M96 40v344M136 40v344M176 40v344M216 40v344" /></g>
+    <use href="#turismo" class="c-gris" transform="translate(392 330)"/>
+    <use href="#turismo" class="c-rojo" transform="translate(962 330)"/>
+    <use href="#turismo" class="c-blanco" transform="translate(1232 330)"/>
+    <use href="#turismo" class="c-azul" transform="translate(1230 82) rotate(180)"/>
+    <path class="maniobra" d="M940 196C850 196 790 214 740 240S720 330 672 330"/>
+    <g class="coche"><use href="#turismo" class="c-escuela"/><g class="cartel"><rect x="-26" y="-19" width="38" height="38" rx="3"/><path d="M-14-13h7v19h13v7h-20z"/></g></g>
+    <use href="#arbol" transform="translate(560 488)"/><use href="#arbol" transform="translate(1100 494) rotate(70)"/><use href="#arbol" transform="translate(1480 486) rotate(150)"/><use href="#arbol" transform="translate(290 496) rotate(200)"/>
+  </svg>
+</section>
+
+<section class="reservar" id="reservar" aria-labelledby="t-reservar">
+  <div class="ancho">
+    <h2 id="t-reservar">Reserva tu práctica</h2>
+    <p class="aviso mal" id="error-carga" role="alert" hidden></p>
+    <noscript><p class="aviso mal">Para reservar desde la web hace falta JavaScript. También puedes llamar al {{telefono}}.</p></noscript>
+    <form id="form-reserva" class="reserva">
+      <div class="pasos">
+        <fieldset><legend>Vehículo</legend><div class="opciones">{{{radiosPermiso}}}</div></fieldset>
+        <fieldset><legend>Profesor</legend><div class="opciones">{{{radiosProfesor}}}</div></fieldset>
+        <fieldset><legend>Día</legend><div class="opciones dias" id="dias"></div></fieldset>
+        <fieldset><legend>Hora</legend><div class="opciones horas" id="horas"></div><p id="sin-horas" hidden>No quedan horas libres con esta combinación. Prueba con otro profesor.</p></fieldset>
+      </div>
+      <div class="resumen">
+        <div aria-live="polite">
+          <p class="cuando" id="resumen-cuando">Buscando horas</p>
+          <p id="resumen-que"></p>
+        </div>
+        <button class="boton" id="continuar" disabled>Continuar</button>
+        <p id="falta-hora">Elige una hora para continuar.</p>
+        <p>Puedes cancelar gratis hasta {{cancelacionHoras}} horas antes.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="minutos" aria-labelledby="t-minutos">
+  <div class="ancho">
+    <h2 id="t-minutos">Así se van los {{duracion}} minutos</h2>
+    <ol>
+      <li><b>5 min</b><span>Te recogemos y repasamos qué toca hoy.</span></li>
+      <li><b>{{minutosConduciendo}} min</b><span>Conduces tú, por zonas de examen y con tráfico real.</span></li>
+      <li><b>5 min</b><span>Te contamos qué mejorar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="camino" aria-labelledby="t-camino">
+  <div class="ancho">
+    <h2 id="t-camino">Del primer día al carnet de coche</h2>
+    <div class="ruta">
+      <div class="via" aria-hidden="true"><svg viewBox="-60 -106 120 212"><g transform="rotate(90)"><use href="#turismo" class="c-escuela"/></g></svg></div>
+      <ol>
+        <li><h3>Matrícula y psicotécnico</h3><p>Trae el DNI. El reconocimiento médico se hace en un centro autorizado.</p></li>
+        <li><h3>Examen teórico</h3><p>30 preguntas. Apruebas con 3 fallos como máximo.</p></li>
+        <li><h3>Prácticas</h3><p>Las reservas aquí, a tu ritmo y con el profesor que prefieras.</p></li>
+        <li><h3>Examen de circulación</h3><p>Vas con tu profesor y en el coche con el que has practicado.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="precios" id="precios" aria-labelledby="t-precios">
+  <div class="ancho">
+    <h2 id="t-precios">Calcula lo que vas a pagar</h2>
+    <div class="cuentas">
+      <div class="calculadora">
+        <label for="cuantas">Número de prácticas</label>
+        <output id="cuantas-valor" for="cuantas">12 prácticas</output>
+        <input type="range" id="cuantas" min="1" max="40" value="12">
+        <p class="total" id="total" aria-live="polite">{{totalInicial}}</p>
+        <p>Con <span id="desglose">{{desgloseInicial}}</span>. Elegimos siempre la combinación más barata.</p>
+      </div>
+      <table>
+        <caption>Tarifas con IVA incluido</caption>
+        <thead><tr><th scope="col">Concepto</th><th scope="col">Precio</th></tr></thead>
+        <tbody>{{{filasPrecio}}}</tbody>
+      </table>
+    </div>
+    <p class="nota">Las tasas de la DGT y el psicotécnico se pagan aparte.</p>
+  </div>
+</section>
+
+<section class="profesores" id="profesores" aria-labelledby="t-profesores">
+  <div class="ancho">
+    <h2 id="t-profesores">Quién da clase cada día</h2>
+    <div class="desliza" tabindex="0" role="region" aria-labelledby="t-profesores">
+      <table>
+        <thead><tr><th scope="col">Profesor</th><th scope="col">Lun</th><th scope="col">Mar</th><th scope="col">Mié</th><th scope="col">Jue</th><th scope="col">Vie</th></tr></thead>
+        <tbody>{{{filasProfesor}}}</tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="mi-reserva" id="mi-reserva" aria-labelledby="t-mi">
+  <div class="ancho">
+    <div><h2 id="t-mi">¿No puedes venir?</h2><p>Cancela con el código que te dimos al reservar. Después puedes elegir otra hora.</p></div>
+    <form id="form-cancelar">
+      <div class="campo"><label for="cancelar-codigo">Código de reserva</label><input id="cancelar-codigo" required minlength="6" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" data-error="e-codigo"><p class="error" id="e-codigo">Escribe el código de 8 letras y números.</p></div>
+      <div class="campo"><label for="cancelar-telefono">Teléfono</label><input id="cancelar-telefono" type="tel" required pattern="[0-9 +.\-]{9,16}" autocomplete="tel" data-error="e-tel2"><p class="error" id="e-tel2">Escribe el teléfono con el que reservaste.</p></div>
+      <button class="boton">Cancelar reserva</button>
+      <p class="aviso" id="aviso-cancelar" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="preguntas" aria-labelledby="t-preguntas">
+  <div class="ancho">
+    <h2 id="t-preguntas">Dudas habituales</h2>
+    <div>
+      <details open><summary>¿Con qué edad puedo empezar?</summary><p>Para examinarte del permiso B y del A2 necesitas tener 18 años cumplidos. Puedes matricularte antes e ir preparando el teórico.</p></details>
+      <details><summary>¿Cuántas prácticas voy a necesitar?</summary><p>Depende de cada persona. Tras las primeras clases, tu profesor te dirá una cifra realista, y puedes calcular el coste en esta página.</p></details>
+      <details><summary>¿Puedo elegir coche automático?</summary><p>Sí. Ten en cuenta que, si te examinas con un automático, tu permiso saldrá limitado a coches automáticos.</p></details>
+      <details><summary>¿Qué pasa si cancelo tarde?</summary><p>Con menos de {{cancelacionHoras}} horas no se puede cancelar desde la web. Llámanos al {{telefono}} y lo vemos.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto" aria-labelledby="t-contacto">
+  <div class="ancho">
+    <h2 id="t-contacto">Ven a vernos en {{ciudad}}</h2>
+    <address>
+      <p>{{direccion}}<br>{{codigoPostal}} {{ciudad}}</p>
+      <p><a href="tel:+34{{telefonoLimpio}}">{{telefono}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+      <p>{{oficinaDias}}<br>de {{oficinaAbre}} a {{oficinaCierra}}</p>
+    </address>
+  </div>
+</section>
+</main>
+
+<footer><div class="ancho">
+  <p>{{nombre}}</p>
+  <p><a href="privacidad.html">Privacidad y aviso legal</a> <a href="panel.html" rel="nofollow" data-panel>Acceso oficina</a></p>
+  {{{notaDemo}}}
+</div></footer>
+
+<dialog id="dialogo-datos" closedby="any" aria-labelledby="titulo-dialogo">
+  <div id="paso-datos">
+    <h2 id="titulo-dialogo">¿A nombre de quién?</h2>
+    <p id="dialogo-cuando"></p>
+    <form id="form-persona">
+      <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name" data-error="e-nombre"><p class="error" id="e-nombre">Escribe tu nombre.</p></div>
+      <div class="campo"><label for="telefono">Teléfono móvil</label><input id="telefono" name="telefono" type="tel" required pattern="(\+34|0034)?[ .\-]?[6-9]([ .\-]?[0-9]){8}" autocomplete="tel" data-error="e-tel"><p class="error" id="e-tel">Escribe un teléfono español de 9 cifras.</p></div>
+      <div class="campo casilla"><input type="checkbox" id="acepta" required data-error="e-acepta"><label for="acepta">He leído la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a></label><p class="error" id="e-acepta">Marca la casilla para reservar.</p></div>
+      <p class="aviso mal" id="error-persona" role="alert"></p>
+      <p class="acciones"><button class="boton" id="confirmar">Confirmar reserva</button><button type="button" class="boton suave" commandfor="dialogo-datos" command="close">Volver</button></p>
+    </form>
+  </div>
+  <div id="paso-hecho" hidden>
+    <h2 id="titulo-hecho" tabindex="-1">Práctica reservada</h2>
+    <p id="hecho-cuando"></p>
+    <p>Guarda este código. Lo necesitas si quieres cancelar:</p>
+    <p class="codigo" id="codigo"></p>
+    <p class="acciones"><button type="button" class="boton" id="calendario">Añadir al calendario</button><button type="button" class="boton suave" commandfor="dialogo-datos" command="close">Cerrar</button></p>
+  </div>
+</dialog>
+</body>
+</html>

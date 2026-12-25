@@ -1,0 +1,5 @@
+web/estilos.css
+  WARN F15 :1 3 different column gaps across multi-column sections (4.5rem), .5rem, .75rem) | fix: One column gap for every multi-column section
+web/index.html
+  DISMISSED 58 :1 553 visible words on the page (450 at most)
+sloplint: 0 FAIL, 1 WARN, 1 DISMISSED across 1 file(s).

@@ -1,0 +1,13 @@
+{
+  "name": "embrague-reservas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Víctor de Lucas Fernández",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "construir": "node construir.mjs",
+    "iniciar": "node construir.mjs && node servidor.js",
+    "test": "node --test"
+  }
+}

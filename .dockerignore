@@ -1,0 +1,6 @@
+web/
+*.db*
+.env
+.git
+docs/
+pruebas/

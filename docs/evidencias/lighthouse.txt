@@ -1,0 +1,2 @@
+mobile Performance 100, Accessibility 100, Best Practices 100, SEO 100, Agentic Browsing 100 | LCP 0.8 s | CLS 0 | Total size was 61 KiB
+desktop Performance 100, Accessibility 100, Best Practices 100, SEO 100, Agentic Browsing 100 | LCP 0.3 s | CLS 0 | Total size was 61 KiB

@@ -1,0 +1,18 @@
+ok 1 - no se ofrece ningún festivo ni fin de semana
+ok 2 - se respeta el aviso mínimo de 12 horas
+ok 3 - una hora ocupada con un profesor sigue libre con otro
+ok 4 - la moto solo la da quien tiene ese permiso
+ok 5 - el precio es el más barato posible
+ok 6 - teléfonos y personas
+ok 7 - dos reservas a la vez de la misma hora: solo entra una
+ok 8 - la lista pública no enseña datos personales
+ok 9 - cancelar exige código y teléfono correctos
+ok 10 - el panel está cerrado sin sesión
+ok 11 - entrar da una cookie HttpOnly y deja ver la agenda
+ok 12 - la contraseña se bloquea tras 5 intentos
+ok 13 - se rechazan otros orígenes, cuerpos grandes y datos raros
+ok 14 - no se puede salir de la carpeta web
+ok 15 - las cabeceras de seguridad están puestas
+# tests 15
+# pass 15
+# fail 0

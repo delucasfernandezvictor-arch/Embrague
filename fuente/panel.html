@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es" data-modo="demo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agenda de la oficina | {{nombre}}</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+<script type="module" src="panel.js"></script>
+</head>
+<body class="panel">
+<header class="barra">
+  <a class="marca" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5"/><path d="M11 6h5v15h8v5H11z"/></svg>{{nombreCorto}}</a>
+  <button type="button" class="boton suave" id="salir" hidden>Cerrar sesión</button>
+</header>
+<main class="ancho">
+  <form id="entrada" hidden>
+    <h1>Entrar en la agenda</h1>
+    <div class="campo"><label for="contrasena">Contraseña</label><input id="contrasena" type="password" required autocomplete="current-password"></div>
+    <p class="aviso mal" id="error-entrada" role="alert"></p>
+    <button class="boton">Entrar</button>
+  </form>
+  <div id="zona" hidden>
+    <div class="cabecera-dia">
+      <div><h1 id="titulo-dia">Agenda</h1><p id="cuenta" role="status"></p></div>
+      <div class="mandos"><button type="button" class="boton suave" id="anterior">Día anterior</button><button type="button" class="boton suave" id="hoy">Hoy</button><button type="button" class="boton suave" id="siguiente">Día siguiente</button><label class="oculto" for="fecha">Ir a una fecha</label><input type="date" id="fecha"></div>
+    </div>
+    <p class="aviso mal" id="error-panel" role="alert"></p>
+    <p id="vacio" hidden>Este día no hay clases. Prueba con el día siguiente.</p>
+    <div class="desliza" tabindex="0" role="region" aria-labelledby="titulo-dia"><table id="agenda"><thead><tr id="cabecera"></tr></thead><tbody id="cuerpo"></tbody></table></div>
+    <p class="nota">Pulsa una hora libre para bloquearla o una práctica para ver el teléfono y cancelarla.</p>
+    {{{notaPanel}}}
+  </div>
+</main>
+<dialog id="ficha" closedby="any" aria-labelledby="ficha-titulo">
+  <h2 id="ficha-titulo"></h2><p id="ficha-texto"></p><p class="aviso mal" id="ficha-error" role="alert"></p>
+  <p class="acciones"><button type="button" class="boton" id="ficha-accion"></button><button type="button" class="boton suave" commandfor="ficha" command="close">Volver</button></p>
+</dialog>
+</body>
+</html>

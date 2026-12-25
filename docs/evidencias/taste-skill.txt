@@ -1,0 +1,3 @@
+Looked at 1440, 390, 1024, 768, 320px in 10.4s. Open .taste-skill/look/overview.jpg and story.jpg.
+Open page.jpg for the scroll layout. Check repeated splits and controls.
+REVIEW headline 1024/320 #titulo — 3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading.

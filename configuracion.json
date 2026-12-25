@@ -1,0 +1,33 @@
+{
+  "demostracion": true,
+  "nombre": "Autoescuela Embrague",
+  "nombreCorto": "Embrague",
+  "ciudad": "Segovia",
+  "dominio": "https://embrague.example",
+  "telefono": "921 000 000",
+  "email": "hola@embrague.example",
+  "direccion": "Calle de Ejemplo, 12",
+  "codigoPostal": "40001",
+  "titular": "Nombre o razón social del titular",
+  "nif": "NIF pendiente",
+  "zonaHoraria": "Europe/Madrid",
+  "horarioOficina": { "dias": "Lunes a viernes", "abre": "10:00", "cierra": "20:00" },
+  "duracionMinutos": 45,
+  "avisoMinimoHoras": 12,
+  "cancelacionHoras": 24,
+  "diasVista": 21,
+  "maxReservasActivas": 3,
+  "conservarDias": 365,
+  "festivos": ["2026-12-25", "2027-01-01", "2027-01-06", "2027-03-26", "2027-10-12", "2027-11-01", "2027-12-06", "2027-12-08"],
+  "permisos": [
+    { "id": "B", "nombre": "Coche", "detalle": "Permiso B" },
+    { "id": "A2", "nombre": "Moto", "detalle": "Permiso A2" },
+    { "id": "R", "nombre": "Reciclaje", "detalle": "Ya tengo carnet" }
+  ],
+  "profesores": [
+    { "id": "nuria", "nombre": "Nuria", "permisos": ["B", "R"], "vehiculo": "Coche manual", "dias": [1, 2, 3, 4, 5], "horas": ["09:00", "10:00", "11:00", "12:00", "13:00"] },
+    { "id": "tomas", "nombre": "Tomás", "permisos": ["B", "R"], "vehiculo": "Coche automático", "dias": [1, 2, 3, 4], "horas": ["16:00", "17:00", "18:00", "19:00", "20:00"] },
+    { "id": "irene", "nombre": "Irene", "permisos": ["B", "A2"], "vehiculo": "Coche manual y moto", "dias": [1, 3, 5], "horas": ["10:00", "11:00", "12:00", "17:00", "18:00", "19:00"] }
+  ],
+  "precios": { "matricula": 90, "practica": 32, "bonos": [ { "practicas": 5, "precio": 150 }, { "practicas": 10, "precio": 290 } ] }
+}

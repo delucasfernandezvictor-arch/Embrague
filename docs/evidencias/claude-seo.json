@@ -1,0 +1,109 @@
+{
+  "url": "https://embrague.example/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Autoescuela Embrague en Segovia: reserva pr\u00e1cticas online",
+    "title_length": 57,
+    "title_count": 1,
+    "meta_description": "Reserva pr\u00e1cticas de coche y moto en Segovia desde el m\u00f3vil. Elige profesor, d\u00eda y hora, mira precios y cambia tu cita sin llamar.",
+    "meta_description_length": 130,
+    "h1": [
+      "Elige hora y ponte al volante"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://embrague.example/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": null,
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "es",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 0,
+      "content_total": 0,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 3,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 25,
+      "query_params": []
+    },
+    "html_bytes": 16262,
+    "dom": {
+      "nodes": 330,
+      "max_depth": 12,
+      "max_children": 19,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:locale": "es_ES",
+      "og:title": "Autoescuela Embrague: reserva tus pr\u00e1cticas online",
+      "og:description": "Elige profesor, d\u00eda y hora desde el m\u00f3vil.",
+      "og:url": "https://embrague.example/",
+      "og:image": "https://embrague.example/portada.jpg"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 507,
+    "words_measured": true,
+    "title_relevance": 0.83,
+    "description_relevance": 0.82
+  },
+  "findings": [],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0,
+    "total": 0,
+    "checks_run": 47
+  }
+}
